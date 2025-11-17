@@ -1,0 +1,14 @@
+<img width="1919" height="965" alt="Capture d&#39;écran 2025-11-17 180716" src="https://github.com/user-attachments/assets/2298137e-fb85-4807-aa93-4b4468d340cd" />
+<img width="1919" height="1023" alt="Capture d&#39;écran 2025-11-17 181420" src="https://github.com/user-attachments/assets/e4d747ce-7415-4cfb-8faa-dcfe35586b79" />
+<img width="1919" height="1024" alt="Capture d&#39;écran 2025-11-17 182203" src="https://github.com/user-attachments/assets/52a20f34-aaa6-446b-a4ca-b2a78f1223b4" />
+<img width="1919" height="1022" alt="Capture d&#39;écran 2025-11-17 182528" src="https://github.com/user-attachments/assets/98c48f49-7645-4797-8ef5-47eec28c2ef4" />
+<img width="1919" height="1019" alt="Capture d&#39;écran 2025-11-17 182611" src="https://github.com/user-attachments/assets/09e7d253-f33d-4512-91f6-b1247b15cb56" />
+<img width="1919" height="1024" alt="Capture d&#39;écran 2025-11-17 183030" src="https://github.com/user-attachments/assets/1e266bc3-dca3-401a-be61-e24508a45edf" />
+<img width="1919" height="1027" alt="Capture d&#39;écran 2025-11-17 183108" src="https://github.com/user-attachments/assets/f0cf4f31-ac31-4466-9703-76b2936830b0" />
+<img width="1919" height="1027" alt="Capture d&#39;écran 2025-11-17 183243" src="https://github.com/user-attachments/assets/c941565c-e59e-4fc4-b1fd-41185dbd8ef6" />
+<img width="1919" height="1025" alt="Capture d&#39;écran 2025-11-17 183417" src="https://github.com/user-attachments/assets/fd802281-b54e-4330-a8b4-6f61b6f4d28c" />
+<img width="1919" height="1023" alt="Capture d&#39;écran 2025-11-17 183732" src="https://github.com/user-attachments/assets/c5acf046-aa62-45af-8536-602cdd0f4e18" />
+<img width="1919" height="1027" alt="Capture d&#39;écran 2025-11-17 183922" src="https://github.com/user-attachments/assets/07f9b04f-0e22-4ab5-9afa-fe5b79c0a78c" />
+<img width="1919" height="1024" alt="Capture d&#39;écran 2025-11-17 184041" src="https://github.com/user-attachments/assets/daef543a-1ef8-45b8-93a5-7645bff884ba" />
+<img width="1919" height="1022" alt="Capture d&#39;écran 2025-11-17 184157" src="https://github.com/user-attachments/assets/3ceec134-782a-4045-9d31-c84e896e841a" />
+<img width="1919" height="1022" alt="Capture d&#39;écran 2025-11-17 184237" src="https://github.com/user-attachments/assets/3e4c15ec-9306-4a4d-828c-31c86ee3184c" />
